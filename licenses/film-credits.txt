@@ -1,0 +1,6 @@
+Which Questions Should Go to the Cloud?
+The film uses original scene compositions, code-authored diagrams, procedural instruments and paper/pen foley. The experiment data and confirmed bilingual script come from the user's research project.
+Sketchnote ink renderer (vendor/ink.js; general drawing and lettering only) and glyph centerlines (vendor/glyphs.json) adapted from Lemo-Opuscar. Copyright 2026 LemoLab, MIT. https://github.com/lemomo-ai/lemo-opuscar ; full licence in vendor/LICENSE.
+Kalam Bold, Patrick Hand, and ZCOOL KuaiLe: SIL Open Font License 1.1. https://github.com/google/fonts/tree/main/ofl ; individual licences included in fonts/.
+English synthetic performance: Kokoro-82M, voice af_heart, rendered locally using kokoro-onnx. Weights: Apache License 2.0. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx
+No commercial audio or external recordings are used.

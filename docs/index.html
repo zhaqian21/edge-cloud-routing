@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
+  <meta name="description" content="One local verification and a learned tie-break for budgeted edge–cloud question answering. Explore four model pairings and reproduce the results.">
+  <title>Edge–Cloud Routing · Which questions should go to the cloud?</title>
+  <link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap mast"><a href="#main" class="brand"><i aria-hidden="true"></i>Edge–Cloud Routing</a>
+<nav aria-label="Site"><a href="#results">Results</a><a href="#reproduce">Reproduce</a><a href="#models">Models</a><a href="https://github.com/zhaqian21/edge-cloud-routing">GitHub ↗</a></nav></div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="headline"><div class="intro">
+<h1 id="headline">Which questions should go to the <em>cloud?</em></h1>
+<p>A local model answers and checks its work once. When questions tie for the last cloud call, we choose the one most likely to gain a correct answer.</p>
+<div class="actions"><a class="button" href="#demo"><span aria-hidden="true">▶</span> Watch demo</a><a href="#reproduce">Reproduce results ↗</a><a href="#models">Download models ↓</a></div></div>
+<figure class="notebook"><figcaption>The routing rule</figcaption>
+<ol><li><img src="assets/answer.webp" alt=""><div><b>Answer locally</b><span>Read the question and its evidence.</span></div></li>
+<li><img src="assets/check.webp" alt=""><div><b>Check once</b><span>Send lower-confidence answers first.</span></div></li>
+<li><img src="assets/ticket.webp" alt=""><div><b>Break the cutoff tie</b><span>Choose the higher expected net gain.</span></div></li></ol>
+<div class="equation">P(rescue) − P(spoil)</div></figure>
+</section>
+<section id="results"><div class="secthead"><h2>Results</h2><a href="https://github.com/zhaqian21/edge-cloud-routing/blob/main/paper/main-results.md">Full paper tables ↗</a></div>
+<p>20,000 questions across five datasets. Each fixed-budget method sends 1,000 of every 2,000 questions to the cloud. Accuracy is exact match.</p>
+<div class="selectors"><label>Local model <select id="local"><option>Qwen3.5-9B</option><option>MiniCPM4.1-8B</option></select></label><label>Cloud API <select id="cloud"><option>Qwen3.8-Flash</option><option>LongCat-2.5</option></select></label></div>
+<p id="pair" class="pair" aria-live="polite"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Exact-match results table"><table id="grid"><caption class="sr">Accuracy, cloud calls and API cost for the selected model pair</caption><thead></thead><tbody></tbody></table></div>
+<p id="foot" class="foot"></p>
+<noscript><p>View the four model combinations in the full paper tables linked above.</p></noscript></section>
+<section id="demo"><div class="secthead"><h2>Watch the demo</h2><span>3 min 31 s · English / 中文</span></div>
+<video controls playsinline preload="none" poster="assets/film-poster.jpg" aria-label="Which questions should go to the cloud? English narration with bilingual captions" src="https://github.com/zhaqian21/edge-cloud-routing/releases/download/paper-v1/which-questions-go-cloud.mp4"></video>
+<div class="links"><a href="https://github.com/zhaqian21/edge-cloud-routing/releases/download/paper-v1/which-questions-go-cloud.mp4">Download MP4 ↓</a><a href="https://github.com/zhaqian21/edge-cloud-routing/blob/main/paper/demo/ten-shot-script.md">Read the bilingual script ↗</a></div></section>
+<section id="reproduce"><div class="secthead"><h2>Reproduce the results</h2><a href="https://github.com/zhaqian21/edge-cloud-routing">Setup and downloads ↗</a></div>
+<div class="twocol"><article><h3>Replay the paper</h3><p>Rebuild all 90 table rows from frozen, anonymous outcomes on CPU.</p><pre>python -m paper.reproduce paper-replay-v1.json.gz</pre></article>
+<article><h3>Train the router</h3><p>Fit the gain predictor on four domains and evaluate on the held-out domain.</p><pre>python -m router.train router-features-v1.json.gz --output checkpoints</pre></article></div></section>
+<section id="models"><div class="secthead"><h2>Download models</h2><a href="https://github.com/zhaqian21/edge-cloud-routing/blob/main/MODELS.md">Pinned revisions ↗</a></div>
+<div class="twocol"><article><h3>Router checkpoints</h3><ul>
+<li><a href="https://modelscope.cn/models/zhaqian/edge-cloud-risk-small-routers">Our lightweight routers ↗</a></li>
+<li><a href="https://modelscope.cn/models/zhaqian/edge-cloud-risk-outcome">Outcome Router ↗</a></li>
+<li><a href="https://modelscope.cn/models/zhaqian/routebert-hybrid-minicpm41-20261123">Hybrid LLM ↗</a></li></ul></article>
+<article><h3>Local answer models</h3><ul><li><a href="https://modelscope.cn/models/Qwen/Qwen3.5-9B">Qwen3.5-9B ↗</a></li><li><a href="https://modelscope.cn/models/OpenBMB/MiniCPM4.1-8B">MiniCPM4.1-8B ↗</a></li></ul></article></div></section>
+</main><footer class="wrap"><a href="#main">Edge–Cloud Routing ↑</a><a href="https://github.com/zhaqian21/edge-cloud-routing/releases/tag/paper-v1">Paper release ↗</a></footer></body></html>

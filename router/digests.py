@@ -1,0 +1,3 @@
+"""SHA-256 of the public, content-verified numerical inputs for paper-v1."""
+FEATURES_SHA256 = "bf99ae0b1b9b501369233660e5e514d388fc5ec0957200dc9a95128e459df276"
+REPLAY_SHA256 = "160a18edcd6988777a8252f09042b4f829d20a5550957db4637b450f0d4f67d3"

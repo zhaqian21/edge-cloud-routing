@@ -1,0 +1,254 @@
+﻿1
+00:00:00,670 --> 00:00:04,758
+When the answer is right there in the text, a small local model can find it.
+答案就写在原文里时，本地小模型就能找到。
+
+2
+00:00:04,818 --> 00:00:08,306
+The evidence stays on your device, and you save an API call.
+资料留在设备上，也省下一次 API 调用。
+
+3
+00:00:08,366 --> 00:00:10,888
+A cloud model can help connect scattered clues.
+线索分散时，云端模型能帮忙把它们连起来。
+
+4
+00:00:10,948 --> 00:00:13,206
+But each call takes time and costs money.
+但每次调用都要等待、付费。
+
+5
+00:00:13,266 --> 00:00:16,872
+Sometimes it even changes a right answer into a wrong one.
+有时还会把对答改错。
+
+6
+00:00:16,932 --> 00:00:19,181
+So which question gets this cloud ticket?
+那么，这张上云券该给哪道题？
+
+7
+00:00:19,761 --> 00:00:21,732
+First, the local model answers.
+先让端侧模型答题。
+
+8
+00:00:21,792 --> 00:00:26,405
+Then we ask that same model to check its answer against the evidence, just once.
+再让同一个模型对照证据检查自己的答案，只查一次。
+
+9
+00:00:26,465 --> 00:00:29,399
+The least confident answers go to the front of the queue.
+核验时最没把握的答案，优先上云。
+
+10
+00:00:29,459 --> 00:00:33,586
+Now there’s one cloud call left, and two questions have the same score.
+现在只剩一个上云名额，两道题却同分。
+
+11
+00:00:33,646 --> 00:00:35,672
+Does sending either one help equally?
+把哪道送上去，效果都一样吗？
+
+12
+00:00:36,252 --> 00:00:39,102
+On the first question, the local model missed a link.
+第一道题，本地漏了一条线索。
+
+13
+00:00:39,162 --> 00:00:40,880
+The cloud might fix its answer.
+云端可能救回来。
+
+14
+00:00:40,940 --> 00:00:45,037
+On the second, the local answer is already right. Switching might spoil it.
+第二道题，本地已经答对，换个答案反而可能改错。
+
+15
+00:00:45,097 --> 00:00:49,788
+From past pairs of local and cloud answers, we learn to estimate both chances.
+我们从历史上成对的端云答案里估计这两种概率。
+
+16
+00:00:49,848 --> 00:00:53,494
+Subtract the risk of spoiling an answer from the chance of fixing it.
+救回的概率减去改错的风险。
+
+17
+00:00:53,554 --> 00:00:55,297
+That’s the expected net gain.
+这就是预计净收益。
+
+18
+00:00:55,357 --> 00:00:58,618
+We use it only to break ties at the budget cutoff.
+只有在预算分界线上遇到同分题，我们才用净收益决定谁上云。
+
+19
+00:00:59,198 --> 00:01:03,963
+Across five datasets, the local model alone gets about 48 percent right.
+在五个数据集上，全由端侧作答，正确率约为 48%。
+
+20
+00:01:04,023 --> 00:01:07,660
+Sending everything to the cloud gets about 63 percent.
+全部上云，约为 63%。
+
+21
+00:01:07,720 --> 00:01:13,152
+Send half the questions at random, and accuracy averages 55.5 percent.
+随机挑一半上云，平均正确率约为 55.5%。
+
+22
+00:01:13,212 --> 00:01:17,253
+Choose that half with our method, and it reaches 60.4 percent.
+用我们的方法挑这一半，就达到 60.4%。
+
+23
+00:01:17,313 --> 00:01:23,204
+That’s a gain of 4.85 percentage points, with exactly the same number of cloud calls.
+同样多的云调用，仅改变选题方式，正确率就提高了 4.85 个百分点。
+
+24
+00:01:23,784 --> 00:01:27,143
+Of these six baselines, Outcome Router comes closest.
+六种基线中，最接近我们的是 Outcome Router。
+
+25
+00:01:27,203 --> 00:01:34,616
+Training its four-billion-parameter router took 85 GPU-hours across five folds on H20 hardware.
+它的 4B 路由器五折训练累计用了约 85 个 H20 卡时。
+
+26
+00:01:34,676 --> 00:01:38,010
+With the answer and verification features already in hand,
+有了答题和核验特征，
+
+27
+00:01:37,970 --> 00:01:44,885
+our lightweight predictor took under three seconds to fit and calibrate all five folds on four CPU threads.
+我们的轻量预测器只用四个 CPU 线程，不到三秒就完成了五折拟合与校准。
+
+28
+00:01:44,945 --> 00:01:52,253
+With the same cloud-call budget and nearly identical API bills, we got 451 more answers right.
+上云名额相同，API 账单也几乎一样，我们多答对了 451 道。
+
+29
+00:01:52,833 --> 00:01:55,913
+Here’s the trade-off against sending everything to the cloud.
+和全部上云相比，这里有一笔取舍。
+
+30
+00:01:55,973 --> 00:02:00,623
+The API bill drops from four dollars twenty-six to two dollars seventeen.
+API 账单从 4.26 美元降到 2.17 美元。
+
+31
+00:02:00,683 --> 00:02:04,896
+The yellow gap is a 49 percent saving in cloud API fees.
+黄色这一段，就是省下的约 49% 云端 API 费用。
+
+32
+00:02:04,956 --> 00:02:08,884
+Average accuracy falls by about 2.8 percentage points.
+对应的平均正确率降低了约 2.8 个百分点。
+
+33
+00:02:09,464 --> 00:02:14,440
+What if we switch the local model to MiniCPM, or the cloud model to LongCat?
+把端侧换成 MiniCPM，或者把云端换成 LongCat，结果如何？
+
+34
+00:02:14,500 --> 00:02:18,872
+Across all four pairings, our method leads these six baselines on average.
+四种搭配下，我们的平均正确率都领先这六种基线。
+
+35
+00:02:18,932 --> 00:02:22,751
+Each time, it gains over two percentage points on Outcome Router.
+每组都比 Outcome Router 高出两个百分点以上。
+
+36
+00:02:23,331 --> 00:02:30,088
+Ranking by estimated gain alone, without verification, gives 58.43 percent accuracy.
+不做核验，直接按预计净收益排序，正确率是 58.43%。
+
+37
+00:02:30,148 --> 00:02:32,013
+Now look at the bottom two rows.
+再看下面两行。
+
+38
+00:02:32,073 --> 00:02:36,087
+Both check each answer once. Both prioritize low confidence.
+两种方法都只查一次，都优先把没把握的题送上云。
+
+39
+00:02:36,147 --> 00:02:38,736
+The only change is what happens at a tie.
+唯一的区别是同分时怎么选。
+
+40
+00:02:38,796 --> 00:02:44,606
+Choosing by net gain instead of drawing lots adds about 1.38 percentage points.
+把抽签换成按净收益选，平均正确率就提高了约 1.38 个百分点。
+
+41
+00:02:45,186 --> 00:02:46,490
+More checks do help.
+多查几次确实有用。
+
+42
+00:02:46,550 --> 00:02:53,174
+But on twenty thousand questions, going from one check to eight means running a hundred and forty thousand extra checks.
+但在两万道题上，从每题一次加到八次，就要额外做十四万次本地核验。
+
+43
+00:02:53,234 --> 00:02:56,745
+Those extra checks produce 87 more correct answers.
+这些额外的核验最终多换来 87 道正确答案。
+
+44
+00:02:56,805 --> 00:03:01,236
+Eight times as many checks, for a gain of less than half a percentage point.
+核验次数变成八倍，正确率只提高了不到半个百分点。
+
+45
+00:03:01,296 --> 00:03:04,698
+That’s why we choose one check when local compute is limited.
+这就是端侧算力有限时，我们选择只查一次的理由。
+
+46
+00:03:05,278 --> 00:03:07,359
+What if the cloud budget changes?
+如果上云预算变了呢？
+
+47
+00:03:07,419 --> 00:03:14,228
+With one local check per question, average accuracy rises at every step as we send more questions to the cloud.
+固定每题只查一次，逐档提高上云比例，五域平均正确率也逐档提高。
+
+48
+00:03:14,288 --> 00:03:20,378
+At 90 percent, we’re just 0.155 percentage points below the all-cloud result,
+送九成题上云，正确率离全部上云只差 0.155 个百分点，
+
+49
+00:03:20,338 --> 00:03:22,486
+while saving one in ten cloud calls.
+还能省下一成云调用。
+
+50
+00:03:22,546 --> 00:03:24,196
+So who gets the last ticket?
+所以，最后这张券该给谁？
+
+51
+00:03:24,256 --> 00:03:27,903
+The question the cloud is most likely to turn from wrong to right.
+给那道最有希望因为上云而答对的题。
