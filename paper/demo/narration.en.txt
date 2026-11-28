@@ -1,0 +1,29 @@
+01  Which questions should go to the cloud?
+When the answer is right there in the text, a small local model can find it. The evidence stays on your device, and you save an API call. A cloud model can help connect scattered clues. But each call takes time and costs money. Sometimes it even changes a right answer into a wrong one. So which question gets this cloud ticket?
+
+02  One answer. One check.
+First, the local model answers. Then we ask that same model to check its answer against the evidence, just once. The least confident answers go to the front of the queue. Now there’s one cloud call left, and two questions have the same score. Does sending either one help equally?
+
+03  When two questions tie
+On the first question, the local model missed a link. The cloud might fix its answer. On the second, the local answer is already right. Switching might spoil it. From past pairs of local and cloud answers, we learn to estimate both chances. Subtract the risk of spoiling an answer from the chance of fixing it. That’s the expected net gain. We use it only to break ties at the budget cutoff.
+
+04  Three ways to spend the budget
+Across five datasets, the local model alone gets about 48 percent right. Sending everything to the cloud gets about 63 percent. Send half the questions at random, and accuracy averages 55.5 percent. Choose that half with our method, and it reaches 60.4 percent. That’s a gain of 4.85 percentage points, with exactly the same number of cloud calls.
+
+05  What does it take to train a router?
+Of these six baselines, Outcome Router comes closest. Training its four-billion-parameter router took 85 GPU-hours across five folds on H20 hardware. With the answer and verification features already in hand, our lightweight predictor took under three seconds to fit and calibrate all five folds on four CPU threads. With the same cloud-call budget and nearly identical API bills, we got 451 more answers right.
+
+06  What does the cloud bill look like?
+Here’s the trade-off against sending everything to the cloud. The API bill drops from four dollars twenty-six to two dollars seventeen. The yellow gap is a 49 percent saving in cloud API fees. Average accuracy falls by about 2.8 percentage points.
+
+07  Change the model. Change the provider.
+What if we switch the local model to MiniCPM, or the cloud model to LongCat? Across all four pairings, our method leads these six baselines on average. Each time, it gains over two percentage points on Outcome Router.
+
+08  What matters at the cutoff?
+Ranking by estimated gain alone, without verification, gives 58.43 percent accuracy. Now look at the bottom two rows. Both check each answer once. Both prioritize low confidence. The only change is what happens at a tie. Choosing by net gain instead of drawing lots adds about 1.38 percentage points.
+
+09  How many checks are worth it?
+More checks do help. But on twenty thousand questions, going from one check to eight means running a hundred and forty thousand extra checks. Those extra checks produce 87 more correct answers. Eight times as many checks, for a gain of less than half a percentage point. That’s why we choose one check when local compute is limited.
+
+10  What if the budget changes?
+What if the cloud budget changes? With one local check per question, average accuracy rises at every step as we send more questions to the cloud. At 90 percent, we’re just 0.155 percentage points below the all-cloud result, while saving one in ten cloud calls. So who gets the last ticket? The question the cloud is most likely to turn from wrong to right.

@@ -1,0 +1,1129 @@
+{
+  "cloud_answer_sources": [
+    "Qwen3.8-Flash historical on-wire responses and billing",
+    "LongCat-2.5 historical on-wire responses and known-charge billing"
+  ],
+  "cohort": {
+    "domains": 5,
+    "fixed_cloud_budget_per_panel": 1000,
+    "musique_evidence": {
+      "cloud_passages": 8,
+      "local_passages": 4
+    },
+    "panels_per_domain": 2,
+    "questions": 20000,
+    "questions_per_panel": 2000
+  },
+  "modelscope": [
+    {
+      "checkpoints": 20,
+      "files": {
+        ".gitattributes": {
+          "bytes": 2075,
+          "sha256": "247a3cfc672484dd40bdf07af0f83ee7a4457e9a995dadb47eedc36c630103b6"
+        },
+        "LICENSE": {
+          "bytes": 1141,
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        "README.md": {
+          "bytes": 1233,
+          "sha256": "a6f5260b067647b447ae8e34db90e51b0c799735d148edf5eae2587892656248"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 15895,
+          "sha256": "21713c7ca03516a9fa429cddbff7857dbb409c04263b2f093137d28acb08619f"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "5d2b9a1d47f3f13897ad49f0a6be4cb9f32fd004749ba1bb17c7fb5ff3a2c746"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "ac61ca94cba07cf907575644f164cf601ae493ee7ac2c85bb24282c604811e70"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "fb70837145258c6b426b954fcfc2634f0c5343c98e41dd5dc334f90110544e67"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "266c7dc60d40dd371c8e7749d31b64009c45d625fb04cd34043870c1f0870e0e"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "af66da4b14059e079830e158bd3e6fa083653ccd42ed5052e956b73993322016"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "172ad8f15fe9d6918001c2b946c32a53426a5dad8140a8394d5942fb7ed6cd02"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "69b6b38e4521e4b175a6432d4e8df08f44ae3d94b91e30fbf3023d47e0b3262b"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "b2676c3497dfedc05175927cb60770e69159c38f3e2dbb078edbd2acba45819d"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "32738ed9cb0053a5846c7a38da1c0d920fb95ff6977d127de53903f37b4b5495"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "2acb6b1814c2bfaa006f10d008b116184651d4166ce4e6c0a4c2f50cac2f8ab2"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/flash/drop/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/flash/drop/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/flash/drop/fit.json": {
+          "bytes": 1126,
+          "sha256": "86ce1e554d081c358cbbea937afabda8e074145a4174e43f8b23f862d2ab936c"
+        },
+        "checkpoints/qwen35-9b/flash/drop/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "b50680b7fa7465c4f3a0669e3002aacc151a4579ff4dc484ca0653efadeccaec"
+        },
+        "checkpoints/qwen35-9b/flash/drop/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/flash/drop/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/flash/drop/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/fit.json": {
+          "bytes": 1120,
+          "sha256": "7a1ad6140fe4dbc4d2fe1f48ea48e494cf3761e39d6cc6b1b93a0af9e6f34004"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "9f63ec65d7323269313b8f1593ab90eb1e76e7084c788812ef969ab8d4a38df6"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/flash/musique/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/flash/musique/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/flash/musique/fit.json": {
+          "bytes": 1123,
+          "sha256": "57f3b4b8ee29666f149cb4ba673f3b992e78dbd0674b14a2036e0dd736f52c13"
+        },
+        "checkpoints/qwen35-9b/flash/musique/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "3574c7af7b83641d34c8de6de1bf3ac202290a05549c7402a8190e62e7958143"
+        },
+        "checkpoints/qwen35-9b/flash/musique/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/flash/musique/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/flash/musique/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/fit.json": {
+          "bytes": 1121,
+          "sha256": "e7ec27f42db402871f1fbd618cfc2dc91e251b70b8452eca391add7226380d5a"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "b32cce3d1da68ba1c6881e963ffb824b71e433a9d74e473e98c2b9d8c9236887"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/fit.json": {
+          "bytes": 1120,
+          "sha256": "1a85bb6aa63a1ca5ecbbce978344f6837cf649031c65635a5c32ae5aa29efc74"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "7e0b09742806e1a218d37c70a0221549b1d0f4b3abbdd1bb27ef2fad0c48d2b1"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/fit.json": {
+          "bytes": 1126,
+          "sha256": "e323381477b04e509ae72d26f469e3440c2f2f099837f62e7b572f1297d9bf58"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "ad8c8233740deee2cffedba2e37e876cbdf24395b21a3d22be661635433bfd3d"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/fit.json": {
+          "bytes": 1123,
+          "sha256": "14ed99c5b8bf380e56ce558e3f46b99d285da2e6a88b078fac4495c900cf3257"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "0ae3cac5bfe875e10c0efdb92e71925067d75d9e979f33a78e5a8812364f39cd"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/fit.json": {
+          "bytes": 1123,
+          "sha256": "da4cd36be8db65730876b6daffeb0376a61ee26715daa5e3d7d6ed24710b8746"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "c9c81f964ed045ffe1468bb2f7e158f9e63e697d6d8bfdc4fd0663e375ff95ba"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/fit.json": {
+          "bytes": 1119,
+          "sha256": "9c7786fbc7413c693942d4cb4dc1daaece49474260e3260b4fc7cdee53de1c22"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "b65a281ab95af0d859385506f0c715dc35850c3fa85f71cac30bf1d7dd7bf243"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/added_tokens.json": {
+          "bytes": 23,
+          "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/config.json": {
+          "bytes": 961,
+          "sha256": "66a413f9463b84712b848af67dcb47a973a391ebf041d5f7bf9edbca13df2e45"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/fit.json": {
+          "bytes": 1122,
+          "sha256": "a97183b48a39d097e645a6e6a98d9a5c910f4d063a599eeab3b4d09158ef8d63"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/model.safetensors": {
+          "bytes": 1740300340,
+          "sha256": "0ced1a56d9b31243077878cb96115b3d767f497eeef0fbdf21bd7758b346b132"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/special_tokens_map.json": {
+          "bytes": 286,
+          "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/spm.model": {
+          "bytes": 2464616,
+          "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/tokenizer_config.json": {
+          "bytes": 1285,
+          "sha256": "2d4cb82493b36f48593a41fbcbd4a37c87e7dcf49d15a328d919847c5aced76c"
+        },
+        "model-index.json": {
+          "bytes": 3486,
+          "sha256": "a703aac1bae4185a30991a4311b8c5bc2b13fb5e1c34ac2a1f8468212f73e7bc"
+        }
+      },
+      "name": "Hybrid LLM",
+      "repository": "zhaqian/routebert-hybrid-minicpm41-20261123",
+      "revision": "2dc1385de98eddd852b1a133beac41eb24d23fd6"
+    },
+    {
+      "checkpoints": 20,
+      "files": {
+        ".gitattributes": {
+          "bytes": 2075,
+          "sha256": "247a3cfc672484dd40bdf07af0f83ee7a4457e9a995dadb47eedc36c630103b6"
+        },
+        "README.md": {
+          "bytes": 1041,
+          "sha256": "eb68784b811e7c004995af4922a507559275c8d8ee49e6c9f99e5e0d809e7cfd"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 10411,
+          "sha256": "798ddb3a13848a10ab223989c2729bc67b81653ed9d7affc1e686fbf8746c028"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "fae84741588e6891c6ca245fedc9d0c227e845b0c1f846ca87a85a9221566b9b"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "f8160443afffc96f7f81e7ccdc2ae6d68f1e4d44eb9b5fb64405a63d25537236"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "2252945ad11aca47ecae8b0c1f57854048046b16b2b5c9e374386acdeeff0b78"
+        },
+        "checkpoints/minicpm41-8b/flash/drop/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "83c75d39964d627c1838ef3a73b171689657efd3b147475f72a6eb1b7f637e44"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "a42f802a1016ce16da14be6eb299b7a69f8037aba45cd2b3006230be36b659ac"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "081cb7f3ea5ebbe26cd0f21221fee5c5c845c9fc11621a872b40fae026198a90"
+        },
+        "checkpoints/minicpm41-8b/flash/hotpot/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "8b15a926f1a13c28271ec45c4f76eb99d404ae9f5e7f780d9ed45f37dc694398"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "cda0bc564cc20037aa03638ded0a8a957042d3b3bc528abd5215695b5d5a11d2"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "a58016f1638ac6de36c07dcb22973c446ab9bd190007cebe4c11ef97c8ae0949"
+        },
+        "checkpoints/minicpm41-8b/flash/musique/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "ad0671f5046a0fda292f7758fa757307f3238e0bba3b41db1a5af56467ccac21"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "dcdcc2d5a8fecbb8913bc0267bf9971cc53c558c76cb79f7baeb6c15ac1c9653"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "e6410c90cd58f952e5fece13f06945e052d99f58c402adc39f25ada190f5ebee"
+        },
+        "checkpoints/minicpm41-8b/flash/triviaqa/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "ee23995243182badf65ffdd5ab2b1c6fd8187263cf0cbc51a052db150274737d"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "f3ef5bce5417ca275b24a5761a9ea4d4df424863b13bc5a506932e9d08334cfc"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "491c119a97aa19ddff25b60d4dc88c6cc170bf5d9b9ed1ff117fb608db456ba8"
+        },
+        "checkpoints/minicpm41-8b/flash/twowiki/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "473043e82e675201e81e88506bf18a306d49a87ae58b3d987f300eaa99c17933"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "3a39d53a457d82b25e2aeff43616f23a7ce0cc662e2c87fcf0f37c96df75e3f3"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "a85d58abc019f579b7978c2f9f7de3b8f3a89568c43138c6b757eea56fcaefd5"
+        },
+        "checkpoints/minicpm41-8b/longcat/drop/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "83a7799c5ef7eb100f9a3d28f3793a6a033fa9ba86e7959d589331add5070b01"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "f7139693baa1a83a7aa0c50617655080842dd8820c1672b03af614535c37c218"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "f4b36093548a103697d8b7e83f9782a6d9488df743192658d5762798796aac2d"
+        },
+        "checkpoints/minicpm41-8b/longcat/hotpot/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "8b030dee14a70022fa08d88e9ea76676533b37dd869415aabfd355aa2680cc03"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "953bd03fd025cbcd5f10dd4a2738b0ae8b21c17f9ffa9bc83b0ca69f0e5bed20"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "35239387887dc56d6bbde86381148d191ed7a6907a3f7635f044e6d16b61300c"
+        },
+        "checkpoints/minicpm41-8b/longcat/musique/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "d903342ca1d9c352ac009eaa4b0dc5f5c8fa9566f5fdee915bfc1368ce4e0771"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "f5fd3c0adcf83fec7cc5708938a77c5ebb8cee1925eee97bfc52446d903031e2"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "035210272cda30a27d654d9edb60bcba06c1b6fdd1f8a11fa64719f1fddeed98"
+        },
+        "checkpoints/minicpm41-8b/longcat/triviaqa/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "62dacae8d6186996a674417160aeb5978f44b78ac7b131d8fe46a0dd3e7f5cf8"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "5c0ef63edd778c4f42506e2374a251a3919fdba7bc97a5bd3071593f47efe8df"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "0722f36b7e1bd1969b837413c1b1000b53e2cacd9cd9d802efa29d84e9a1e414"
+        },
+        "checkpoints/minicpm41-8b/longcat/twowiki/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/flash/drop/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "cb13ad6c131573de152ef27148b00d60cbbf6c6433e00754c3a8de4f5ad2cf54"
+        },
+        "checkpoints/qwen35-9b/flash/drop/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "c6e8304163ef5ff2bc115410559631e7b03d76c39026ebbced93a8839ddf39cc"
+        },
+        "checkpoints/qwen35-9b/flash/drop/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "fb828c74190ae157d374dc0f010e1302338422879429fc6da4731614d669349e"
+        },
+        "checkpoints/qwen35-9b/flash/drop/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "a6ab008e3f85e615e2ca546c0461ce4afd1bbffa60cd49a002544dc29bf17bdf"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "b6ba1e7b326660d4262182a9ce2e9da6b5de0f440a813d5b93dfb0ffa8877984"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "db09ce3fc15df32d9e4c33c24c0179f5ebd1b9c9911e894bd350201933f92d04"
+        },
+        "checkpoints/qwen35-9b/flash/hotpot/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/flash/musique/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "d28781d0afc17bf7cfbf2c4324fa9cbfbf23397ed2a6ae2ffd01431f3043ac95"
+        },
+        "checkpoints/qwen35-9b/flash/musique/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "1c7d0a10dfeb7347608f8020984fdc21169ce3bd939a837fc87b92c1849c0221"
+        },
+        "checkpoints/qwen35-9b/flash/musique/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "59e2975f2e037ae5aec6845659a112be9409a56e20f0c3659ce7afd5a2dc5e6f"
+        },
+        "checkpoints/qwen35-9b/flash/musique/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "ce427ec1c531fc42532364f1329f3f15cc01cfcdfdc293c70b1cddea3edd509c"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "fc071516a3fe5a83e1001758654e7b1934c92ed5034698e8b169f73474e9805c"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "8bd89689ba603da2f97cfafa95375c797a762897ae6514cff7a21bcf275a87e0"
+        },
+        "checkpoints/qwen35-9b/flash/triviaqa/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "f4c276143147f6f8efabde3e10426a8dca239f1f5879a656e8ecc47778e26bb0"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "514e482172f8e10493f8624af68289c09249873958211bed7f558fe26b96872d"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "b11291981f62567bcdbf62fc360072979cd97500257025dc3b0c0811590f46ec"
+        },
+        "checkpoints/qwen35-9b/flash/twowiki/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "5c7c58590cfd53246b3d2523b0ebe6be399593db071b3ed615bae86ac97538d8"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "1c8154da183b8ff07b2157d2bac729bd0db849e45e3f549da84b853f3f4f02aa"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "1ffc7cd41c4d3c46b69a7d8258c653b70cb99bd1179850a93d9aed30c8f7b498"
+        },
+        "checkpoints/qwen35-9b/longcat/drop/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "623206d3313ec739084dc2c6c686e0f100f8f0a5f28e172387792eef9c8fefce"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "4889412777b4be1d04417c99ca836ece33d440f13a2b095a6d1856b0e1f3543b"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "f8c4893e9024799acab68f4a19a3e7d68686ddca538ac70e6fa540303967ff01"
+        },
+        "checkpoints/qwen35-9b/longcat/hotpot/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "9780c383405c6cb2224fedd9df152acc4a0527673c4d815253eaeda8689b3bf3"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "ceb218d6da4c41b09924fc083dcd0662f472407e2c865c62a2ecddb5e9115a8f"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "80d7763e5e8a8cc7a6b55055fb105f3e08e0f55da628f5ac1dea014ecccaf232"
+        },
+        "checkpoints/qwen35-9b/longcat/musique/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "0bb97c5c577623d4f5f5361fe6eb9c04e3cc0d68935e3f95d456e502c3d25b78"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "5a03734e02b079fce77a93c1142a2c55724d0be522423191ecd5bb24cbd4f7fe"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "7b2368e15a9cfdb90812ae84cbb6e914de97b8d2aa4a2c646609a439767bf77a"
+        },
+        "checkpoints/qwen35-9b/longcat/triviaqa/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/adapter/adapter_config.json": {
+          "bytes": 1296,
+          "sha256": "fb05c35420e6848dea39afb8270f5da384347a309526da264610227bfc4de659"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/adapter/adapter_model.safetensors": {
+          "bytes": 129934448,
+          "sha256": "d02095bf461cf3a9d75bf0d833569dc9b1c11387dd575d8799f9239beff20327"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/quality_head.pt": {
+          "bytes": 12237,
+          "sha256": "3def64f11a2fb32f2e9f94a848212a8a4ea305eee82ac9407a9c01850b52babf"
+        },
+        "checkpoints/qwen35-9b/longcat/twowiki/scorer_config.json": {
+          "bytes": 129,
+          "sha256": "acf61ca1827f5e7ed77b9a73eb8d815a0878dc9ae806b1f89b6d8eeb889d3d31"
+        },
+        "model-index.json": {
+          "bytes": 5238,
+          "sha256": "61a03182bd4fdc17073f85a2440e1f93f4abf68814d05972885b18a2368f5827"
+        }
+      },
+      "name": "Outcome Router",
+      "repository": "zhaqian/edge-cloud-risk-outcome",
+      "revision": "ff0e15daff4a0b9d0af21a6c8b768a9a696057f4"
+    },
+    {
+      "checkpoints": 25,
+      "files": {
+        ".gitattributes": {
+          "bytes": 2075,
+          "sha256": "247a3cfc672484dd40bdf07af0f83ee7a4457e9a995dadb47eedc36c630103b6"
+        },
+        "README.md": {
+          "bytes": 884,
+          "sha256": "e42af8286205684b287b1d832bda14414b4fd7e462faa672c2c8b2075446b8a9"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 3314,
+          "sha256": "919790b9c20d1bcbcec1319504c5d2e0e655995ed412e6e6e2bff39ee38f88e0"
+        },
+        "model-index.json": {
+          "bytes": 1574,
+          "sha256": "457c4d256711740cbfc38c4b3d76e6a338ecb28ebd4e4634c7c9f79c52f22c74"
+        },
+        "paper/supplemental-model-index.json": {
+          "bytes": 6355,
+          "sha256": "1d80379b96f4fa0a0df446e4b95762bff9aeed760e75c87ce78ca5023aece714"
+        },
+        "paper/verifiers/0/calibration.json": {
+          "bytes": 1325,
+          "sha256": "71e5fffc3cf46aae19dae8a453c3510e75ca7056fc51626e24d590eee07db723"
+        },
+        "paper/verifiers/0/drop.joblib": {
+          "bytes": 73189,
+          "sha256": "3cdd2a44d79ed766912db8a3221d919c03964eaee68e3c834be25071e4534091"
+        },
+        "paper/verifiers/0/hotpot.joblib": {
+          "bytes": 72496,
+          "sha256": "29cf63a7015f79e8e041af04b9e956ec2cefef229c24cd40e90850fa4ce539ec"
+        },
+        "paper/verifiers/0/musique.joblib": {
+          "bytes": 71713,
+          "sha256": "98bdd9b53bbd95ed696bb2af991cc0d170f87f399ebee6e8725c2d6da03bd55a"
+        },
+        "paper/verifiers/0/triviaqa.joblib": {
+          "bytes": 72785,
+          "sha256": "14bbc03308b195f92b81dfff5c25e78aa4a482d4ea5f9d02b902ecf574a3b553"
+        },
+        "paper/verifiers/0/twowiki.joblib": {
+          "bytes": 70725,
+          "sha256": "e415afc6246059d9212f3bd7f3aad192bf9e719f9243ea34b78e36084f13cd2d"
+        },
+        "paper/verifiers/1/calibration.json": {
+          "bytes": 1325,
+          "sha256": "0683dff93e6db684d725b5a79652d3fd019931925f908e5b61f3d8403cc08939"
+        },
+        "paper/verifiers/1/drop.joblib": {
+          "bytes": 73827,
+          "sha256": "f0c0f3467937c66754508e0e049263de1c4fbb09a0edc553652e5c63cd9cb000"
+        },
+        "paper/verifiers/1/hotpot.joblib": {
+          "bytes": 75272,
+          "sha256": "9c726fa6f2e477d41cac7e1668441bf0850bcf8a56f943e7b0f7198b37ffdb74"
+        },
+        "paper/verifiers/1/musique.joblib": {
+          "bytes": 72605,
+          "sha256": "c5cfe0d3cb5f6085b0aeb6eedeb71327a99c919aa0d92e167449aeb373065cb5"
+        },
+        "paper/verifiers/1/triviaqa.joblib": {
+          "bytes": 75595,
+          "sha256": "3742cd6002d8eff815f02d0cbf63782ca4b4210ceefe9524d79ec683a0d30204"
+        },
+        "paper/verifiers/1/twowiki.joblib": {
+          "bytes": 73105,
+          "sha256": "f5f3ced206a6284a5f6c970e3a16534c7d4d3cd07001723a98b55486653c5ff1"
+        },
+        "paper/verifiers/2/calibration.json": {
+          "bytes": 1325,
+          "sha256": "7ebd1a625630c915b1705a297c79eeb6003fe7760b7d054634b663e33ca04618"
+        },
+        "paper/verifiers/2/drop.joblib": {
+          "bytes": 74122,
+          "sha256": "ab192c27995d2ebddee5a2d97056dd9590cb86ea0edfdccd85aed34639cff8bf"
+        },
+        "paper/verifiers/2/hotpot.joblib": {
+          "bytes": 74439,
+          "sha256": "8662698cf113f068f13e92356785305225c267e4b2621b56d4993bc756aeedb9"
+        },
+        "paper/verifiers/2/musique.joblib": {
+          "bytes": 73024,
+          "sha256": "80d4cab429fe8761bca6b807416ed9ccbc92cfb75b811430cebcb268d3746cc4"
+        },
+        "paper/verifiers/2/triviaqa.joblib": {
+          "bytes": 74623,
+          "sha256": "7895c764a1b8ceab41f98c106ce7620a51801460a68bb0bb5ace6d42111ee238"
+        },
+        "paper/verifiers/2/twowiki.joblib": {
+          "bytes": 71175,
+          "sha256": "7f7eb3e465e4607924f0a1ae17726544eaa304ac21dde98e79ef989b4e137385"
+        },
+        "paper/verifiers/4/calibration.json": {
+          "bytes": 1325,
+          "sha256": "a437d63f8cf69bd9dfe43f831c2bf5475058e54def44b9a3421aee864038846b"
+        },
+        "paper/verifiers/4/drop.joblib": {
+          "bytes": 72908,
+          "sha256": "a2d9c940ac144e323ed997ca2505f7f940bedada4b7df2844e90acd6b0e993d4"
+        },
+        "paper/verifiers/4/hotpot.joblib": {
+          "bytes": 72811,
+          "sha256": "135f52ed6cbd14947be550c72b13d54c119d7b12d3295a7fd366a9f70cfaad3f"
+        },
+        "paper/verifiers/4/musique.joblib": {
+          "bytes": 73404,
+          "sha256": "f9b191f58fbbe118f94e1d6bfb2771fa4a3015f62caf019536df1c954e076f91"
+        },
+        "paper/verifiers/4/triviaqa.joblib": {
+          "bytes": 74460,
+          "sha256": "76dca8eb7f234b12b48a79b9e8cba7ba183b330c8fd70e8a2751be9e576e7a60"
+        },
+        "paper/verifiers/4/twowiki.joblib": {
+          "bytes": 71604,
+          "sha256": "439a61bc7bcc5c638cada4998e029f6f79ac826ca3f644243df6e9b8fa3bf79b"
+        },
+        "paper/verifiers/8/calibration.json": {
+          "bytes": 1325,
+          "sha256": "d3518e002c3584dda9f7e03945917fac623dbb4c4be43730326fe381e35b5b9f"
+        },
+        "paper/verifiers/8/drop.joblib": {
+          "bytes": 75111,
+          "sha256": "2650dddb1736b273e5a429c41fb730f48f274be9d2ce2b9e658b6a790203daec"
+        },
+        "paper/verifiers/8/hotpot.joblib": {
+          "bytes": 75463,
+          "sha256": "34b8cb3c1e0d12052f5caefe17e7ddd0cb82cca30b76dde806461a7dda07d005"
+        },
+        "paper/verifiers/8/musique.joblib": {
+          "bytes": 74388,
+          "sha256": "4407bdd96d707bc4adae2ee038103b2e4eb6abc64ca96cf6e55b40200ace69e9"
+        },
+        "paper/verifiers/8/triviaqa.joblib": {
+          "bytes": 78085,
+          "sha256": "1d2bc08222d8b3a404faa2a53fefc77d50bbc97d2e6392552abd3fb08779dd6d"
+        },
+        "paper/verifiers/8/twowiki.joblib": {
+          "bytes": 75026,
+          "sha256": "45c707c2f2caebacd9d5513add529a9a255ed125b13422aa3fb26c884eb765cf"
+        },
+        "requirements.lock.txt": {
+          "bytes": 244,
+          "sha256": "4c594089c8360f88d87542c46ec48b42f646fe37386ae31c75825ebc09d4fa96"
+        }
+      },
+      "name": "Small Routers",
+      "repository": "zhaqian/edge-cloud-risk-small-routers",
+      "revision": "18146adce08f9624ce6f6c423bdd7662cdcf163a"
+    }
+  ],
+  "offline_environment": {
+    "numpy": "1.26.4",
+    "python": "3.9.12"
+  },
+  "paper_file_sha256_lf": {
+    "cloud-budget-sensitivity.md": "3ebed992429eb1058bbfb9bd4c441398d9e1eb938dd75c72b1029928e2a1a889",
+    "component-ablation.md": "b3d007aa65f29e3c34dad6a881030833cb712ebabdefbec910491cccb600b6df",
+    "main-results.md": "b85418c4047abf24eb958304f3dbe576e3a0e768fd6f73b3a943ed581c2989a5",
+    "paired-comparison-automix1.md": "213293fb9256526786f645828cecd29c36ec2517a3933093b2b380f56d8cc5dc",
+    "verification-sensitivity.md": "443ca295d25e629c2cd9d028fffaf1cff6f1a2bdd7c73ab6e347693b82c50bba"
+  },
+  "paper_revision": "0d6a3a6af59ff26195a59d099a0c1ff44eeaaeba",
+  "public_asset": {
+    "bytes": 2122891,
+    "name": "paper-replay-v1.json.gz",
+    "sha256": "160a18edcd6988777a8252f09042b4f829d20a5550957db4637b450f0d4f67d3",
+    "url": "https://github.com/zhaqian21/edge-cloud-routing/releases/download/paper-v1/paper-replay-v1.json.gz"
+  },
+  "schema": 1,
+  "status": {
+    "model_artifacts": "archived",
+    "paper_tables": "replay-verified",
+    "training_inputs": "archived"
+  },
+  "upstream_weights": [
+    {
+      "platform": "huggingface",
+      "repository": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    {
+      "platform": "huggingface",
+      "repository": "openbmb/MiniCPM4.1-8B",
+      "revision": "3a8dfed9c79a45e07dbff95bcd49d792343fa1a3"
+    },
+    {
+      "modelscope_revision": "ed182e32090db791077e12e0f58d22f3daafa173",
+      "platform": "huggingface",
+      "repository": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+    },
+    {
+      "platform": "huggingface",
+      "repository": "microsoft/deberta-v3-large",
+      "revision": "64a8c8eab3e352a784c658aef62be1662607476f"
+    },
+    {
+      "platform": "huggingface",
+      "repository": "routellm/bert_gpt4_augmented",
+      "revision": "86237e3df400762178ea98379477b8296e66d5e4"
+    },
+    {
+      "platform": "huggingface",
+      "repository": "openjev/openjev-FP8",
+      "revision": "b273c468cdc86e75207b94e809052e36ffa17d31"
+    }
+  ],
+  "historical_paper_file_sha256_lf": {
+    "cloud-budget-sensitivity.md": "8c5bd12197fe394554116e477e246788fd84358d9ba8eca1379242040c461e6c",
+    "component-ablation.md": "6161620f93ae9517c4475f876b65f22aa7dc84d80bb5b925389693ac32dea364",
+    "main-results.md": "598ffc98184581614b572a8295695c0adc918b591c257db843f84591bc02d851",
+    "paired-comparison-automix1.md": "213293fb9256526786f645828cecd29c36ec2517a3933093b2b380f56d8cc5dc",
+    "verification-sensitivity.md": "b28a8ea86b8584123d666db2162356db5eca87d9a20fb08b04b4c03afa623c7e"
+  },
+  "paper_writing_revision": "dfee24e79f79e7cf1749bbdd38c02cffe74c5317",
+  "replay_source_revision": "5d5232416a106a649b717ab9ea38d751284ea395"
+}
